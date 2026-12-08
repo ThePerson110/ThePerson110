@@ -94,7 +94,8 @@ Developed a music library application.
 </td>
 </tr>
 </table>
-## Experience
+
+### Experience
 
 ### Programming Mentor | FRC Team 2724 Avalanche Robotics
 
