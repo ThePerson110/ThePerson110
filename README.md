@@ -9,7 +9,7 @@ Cybersecurity | IT Infrastructure | Software Development
 
 I'm a Computer Science student at **UNC Charlotte**, pursuing a Bachelor's degree in Computer Science with an expected graduation in June 2028.
 
-I'm interested in **cybersecurity and IT infrastructure**, particularly offensive and defensive security, threat intelligence, networking, Linux systems, server administration, and automation.
+I'm interested in **Cybersecurity and IT infrastructure**, particularly offensive and defensive security, threat intelligence, networking, Linux systems, server administration, and automation.
 
 I enjoy learning how computer systems work, building practical projects, managing self-hosted services, and using programming to solve real-world problems.
 
