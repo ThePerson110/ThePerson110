@@ -28,73 +28,72 @@ I enjoy learning how computer systems work, building practical projects, managin
 | **Technical Concepts**       | Object-Oriented Programming, Data Structures, API Integration, JSON Parsing, Database Design |
 
 ---
-
 ## Featured Projects
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### Avalanche Competition Intelligence System
 
 **Python · PostgreSQL · AI · Data Processing**
 
-*Private Project*
+Private Project
 
 Developing a competition intelligence platform for FIRST Robotics Competition.
 
-- Designing a PostgreSQL database for historical competition, robot, and scouting information.
-- Building Python workflows for data extraction, processing, and validation.
-- Developing AI-assisted information extraction with human review.
-- Implementing source tracking, data provenance, and correction history.
+- PostgreSQL database design
+- Python data extraction and validation
+- AI-assisted information extraction
+- Data provenance and correction history
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### Raspberry Pi Self-Hosted Photo Server
 
-**Raspberry Pi 400 · Ubuntu Server · Linux · Docker · Immich · Tailscale**
+**Raspberry Pi · Ubuntu Server · Docker · Immich**
 
-Built and maintain a self-hosted photo archive using a Raspberry Pi 400.
+Built and maintain a self-hosted photo archive.
 
-- Run Immich to store and organize personal photo collections.
-- Manage Linux server services and Docker-based applications.
-- Configure remote access using Tailscale.
-- Administer the server locally and remotely through SSH.
-- Manage storage and maintain a self-hosted environment.
+- Immich photo storage
+- Linux server administration
+- Docker-based applications
+- Remote access through Tailscale and SSH
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [CyberAttacksMapViewer](https://github.com/ThePerson110/CyberAttacksMapViewer)
 
 **Python · APIs · JSON**
 
-Developed a dashboard using the CISA Known Exploited Vulnerabilities catalog.
+Developed a cybersecurity dashboard using CISA's Known Exploited Vulnerabilities catalog.
 
-- Integrated APIs to retrieve vulnerability information.
-- Implemented JSON parsing and data validation.
-- Added error handling and vulnerability summaries.
-- Organized vulnerability information to make security data easier to understand.
+- API integration
+- JSON parsing and validation
+- Error handling
+- Vulnerability summaries
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### [Spotify Clone](https://github.com/ThePerson110/Spotifiy_Clone)
 
 **Java · Object-Oriented Programming**
 
-Developed a music library application using object-oriented programming.
+Developed a music library application.
 
-- Implemented music search, filtering, and rating using Java Collections.
-- Built authentication functionality and personalized playlist generation.
-- Implemented a FIFO playback queue.
+- Music search and filtering
+- Authentication
+- Personalized playlists
+- FIFO playback queue
 
-\</td>
-\</tr>
-\</table>
-
----
-
+</td>
+</tr>
+</table>
 ## Experience
 
 ### Programming Mentor | FRC Team 2724 Avalanche Robotics
