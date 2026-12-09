@@ -1,7 +1,7 @@
 # Adrian Gordon
 
 **Computer Science Student at UNC Charlotte**
-Cybersecurity | IT Infrastructure | Software Development
+Cybersecurity | IT Infrastructure 
 
 ---
 
