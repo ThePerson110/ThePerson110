@@ -110,7 +110,6 @@ Developed a music library application.
 ## Areas of Interest
 
 - Cybersecurity and Threat Intelligence
-- Offensive and Defensive Security
 - Network Security and Networking
 - Linux and Systems Administration
 - IT Infrastructure and Server Management
